@@ -1,0 +1,8 @@
+# Bibliothèques nécessaires. Les versions exactes utilisées pour les résultats du mémoire
+# sont à renseigner ci-dessous (voir README, section « Versions »).
+numpy
+pandas
+scipy
+matplotlib
+statsmodels     # ANCOVA dans analyse_groupes.py (le reste fonctionne sans)
+openpyxl        # lecture/écriture des fichiers Excel

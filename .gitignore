@@ -1,0 +1,16 @@
+# DONNÉES DE PARTICIPANTS : ne jamais publier
+*.txt
+!requirements.txt
+sujets.csv
+resultats_*/
+analyse_groupes/
+*.xlsx
+*.xls
+*.acq
+*.mat
+# sorties et fichiers temporaires
+demo/sortie_demo/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
